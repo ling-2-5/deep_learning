@@ -1,0 +1,18 @@
+{
+  "model": "transformer",
+  "test_examples": 3203,
+  "full_test": true,
+  "bleu": 30.19897280260542,
+  "chrf": 26.66631203489993,
+  "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:zh|smooth:exp|version:2.6.0",
+  "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+  "test_nll": 3.122748010883936,
+  "exact_match_percent": 11.270683733999375,
+  "decoding": "greedy; no reference tokens used",
+  "max_new_tokens": 51,
+  "outputs_without_eos": 1,
+  "parameters": 4237568,
+  "unseen_source_examples": 2880,
+  "unseen_source_bleu": 29.58902597304796,
+  "unseen_source_chrf": 26.2107791322445
+}

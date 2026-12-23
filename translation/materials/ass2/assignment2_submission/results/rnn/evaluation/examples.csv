@@ -1,0 +1,11 @@
+﻿id,input,prediction,reference,source_seen_in_train,reached_eos
+30013,He placed emphasis on the importance of education.,他通過馬上擊敲學。,他强调了教育的重要性。,False,True
+11224,I feel a lot better today.,我今天感觉好好。,我今天感觉好多了。,False,True
+8298,Tom doesn't have a dad.,汤姆没有父亲。,汤姆没有爸爸。,True,True
+2924,Tom has no money.,湯姆沒有錢。,Tom沒有錢。,False,True
+4227,It's about to rain.,下雨了要下雨了。,天快要下雨了。,False,True
+9382,Tom died in his kitchen.,湯姆住在他的廚子裡。,汤姆是在自家厨房里死的。,False,True
+1285,We were bored.,我们很压力。,我们感到厌烦了。,False,True
+27495,Do you believe in the existence of ghosts?,你相信鬼存在吗？,你相信有幽灵吗？,True,True
+7815,I know you like sports.,我知道你喜欢体育运动。,我知道你喜欢体育运动。,False,True
+29398,The people were evacuated because of the flood.,人們被控制得最後獎了。,人们因为洪水被疏散了。,False,True

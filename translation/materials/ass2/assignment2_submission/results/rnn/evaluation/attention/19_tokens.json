@@ -1,0 +1,28 @@
+{
+  "source_ids": [
+    43,
+    349,
+    429,
+    35,
+    3
+  ],
+  "predicted_ids": [
+    2226,
+    1548,
+    308,
+    3
+  ],
+  "source_tokens": [
+    "G",
+    "ot",
+    "·it",
+    "?",
+    "[EOS]"
+  ],
+  "predicted_tokens": [
+    "懂",
+    "了吗",
+    "？",
+    "[EOS]"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "model": "minimind2_sft",
+  "full_test": true,
+  "test_examples": 3203,
+  "parameters": 25829888,
+  "bleu": 22.18932572195494,
+  "chrf": 19.824019968911454,
+  "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:zh|smooth:exp|version:2.6.0",
+  "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+  "test_nll": 1.4937782575320155,
+  "nll_note": "MiniMind2 tokenizer; not directly comparable with the RNN BPE NLL.",
+  "exact_match_percent": 6.275366843584139,
+  "outputs_without_eos": 3,
+  "max_new_tokens": 128,
+  "decoding": "greedy; no reference tokens used",
+  "pretrained_sha256": "d6b9868ae7626cf14eea85fd4c94a90ba2a92f065ab308fe80ff42c691f91dba",
+  "checkpoint_sha256": "db64f2d492e9425c67f9a528c34ac7e6a8fffd60c3b4d2e8f212224ca033882e",
+  "evaluation_identity": {
+    "checkpoint_sha256": "db64f2d492e9425c67f9a528c34ac7e6a8fffd60c3b4d2e8f212224ca033882e",
+    "data_metadata": {
+      "identity": {
+        "baseline_metadata": {
+          "seed": 42,
+          "input_sha256": "d766002332a8f21099afd7427138d44f06bed7486a18f7f0f26f217092667d73",
+          "total": 32028,
+          "train": 28825,
+          "test": 3203,
+          "vocab_size": 4000,
+          "max_combined_tokens": 91,
+          "max_source_tokens": 48,
+          "max_target_tokens": 50,
+          "test_exact_pairs_seen_in_train": 0,
+          "test_sources_seen_in_train": 323,
+          "note": "Random row split as required. Repeated sources may cross splits; report overlap."
+        },
+        "tokenizer_sha256": "d98595c6aef70d95f72748582fb9b4f53d76dd58c1ae1dd702ad7c84e1caf5e4",
+        "prefix": "<|im_start|>user\nTranslate the following English sentence into Chinese. Output only the translation.\nEnglish: ",
+        "suffix": "\n<|im_end|>\n<|im_start|>assistant\n",
+        "split_hashes": {
+          "train": "141025e9e6e6d406270370e38801be2c1e512ea0ef06fcfbc5c4a582abcaeb07",
+          "test": "8180b17264b8725a80d5b481da76b8a8fc7a8a6be6c1ad60c16b1927b46bab87"
+        }
+      },
+      "counts": {
+        "train": 28825,
+        "test": 3203
+      },
+      "max_sequence_tokens": 144,
+      "truncation": false,
+      "encoded_hashes": {
+        "train": "408b259affd5a3a664e2e1e26924c88606a2d8d4f4b920893cb72b1a4376c592",
+        "test": "36042b18729223645086b40ca7e010239bce449e4a5efbb3b82de384788bcc0f"
+      }
+    },
+    "limit": 0,
+    "cap": 128,
+    "device_type": "cuda"
+  },
+  "unseen_source_examples": 2880,
+  "unseen_source_bleu": 21.672924386739577,
+  "unseen_source_chrf": 19.389272976342596
+}

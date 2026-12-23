@@ -1,0 +1,45 @@
+{
+  "config": {
+    "model": "transformer",
+    "vocab_size": 4000,
+    "hidden": 256,
+    "layers": 4,
+    "heads": 4,
+    "dropout": 0.1
+  },
+  "settings": {
+    "model": "transformer",
+    "data_dir": "/content/drive/MyDrive/DL_Assignment2/baseline_v1/data",
+    "run_dir": "/content/drive/MyDrive/DL_Assignment2/baseline_v1/runs/transformer",
+    "epochs": 30,
+    "batch_size": 64,
+    "hidden": 256,
+    "layers": 4,
+    "heads": 4,
+    "dropout": 0.1,
+    "lr": 0.0005,
+    "seed": 42,
+    "save_every": 100,
+    "resume": false,
+    "device": "cuda",
+    "amp": true,
+    "max_steps": 0
+  },
+  "metadata": {
+    "seed": 42,
+    "input_sha256": "d766002332a8f21099afd7427138d44f06bed7486a18f7f0f26f217092667d73",
+    "total": 32028,
+    "train": 28825,
+    "test": 3203,
+    "vocab_size": 4000,
+    "max_combined_tokens": 91,
+    "max_source_tokens": 48,
+    "max_target_tokens": 50,
+    "test_exact_pairs_seen_in_train": 0,
+    "test_sources_seen_in_train": 323,
+    "note": "Random row split as required. Repeated sources may cross splits; report overlap."
+  },
+  "parameters": 4237568,
+  "torch_version": "2.14.1+cu130",
+  "device": "Tesla T4"
+}

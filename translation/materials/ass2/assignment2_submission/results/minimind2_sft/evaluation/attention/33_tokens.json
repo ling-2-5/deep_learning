@@ -1,0 +1,26 @@
+{
+  "source_ids": [
+    52,
+    71,
+    2644,
+    33
+  ],
+  "predicted_ids": [
+    1979,
+    269,
+    814,
+    2
+  ],
+  "source_tokens": [
+    "R",
+    "e",
+    "ally",
+    "?"
+  ],
+  "predicted_tokens": [
+    "真",
+    "的",
+    "？",
+    "<|im_end|>"
+  ]
+}

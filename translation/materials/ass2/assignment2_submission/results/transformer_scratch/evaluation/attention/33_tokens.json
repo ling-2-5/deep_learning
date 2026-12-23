@@ -1,0 +1,24 @@
+{
+  "source_ids": [
+    54,
+    73,
+    743,
+    35
+  ],
+  "predicted_ids": [
+    1169,
+    308,
+    3
+  ],
+  "source_tokens": [
+    "R",
+    "e",
+    "ally",
+    "?"
+  ],
+  "predicted_tokens": [
+    "真的",
+    "？",
+    "[EOS]"
+  ]
+}

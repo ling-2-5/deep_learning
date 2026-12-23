@@ -1,0 +1,6 @@
+{
+  "torch": "2.14.1+cu130",
+  "device": "cuda",
+  "hardware": "Tesla T4",
+  "parameters": 25829888
+}

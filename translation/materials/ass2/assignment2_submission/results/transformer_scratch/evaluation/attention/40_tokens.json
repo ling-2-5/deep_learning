@@ -1,0 +1,28 @@
+{
+  "source_ids": [
+    37,
+    91,
+    332,
+    437,
+    18
+  ],
+  "predicted_ids": [
+    426,
+    2158,
+    262,
+    3
+  ],
+  "source_tokens": [
+    "A",
+    "w",
+    "es",
+    "ome",
+    "."
+  ],
+  "predicted_tokens": [
+    "好",
+    "棒",
+    "。",
+    "[EOS]"
+  ]
+}

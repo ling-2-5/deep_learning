@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "baseline_metadata": {
+      "seed": 42,
+      "input_sha256": "d766002332a8f21099afd7427138d44f06bed7486a18f7f0f26f217092667d73",
+      "total": 32028,
+      "train": 28825,
+      "test": 3203,
+      "vocab_size": 4000,
+      "max_combined_tokens": 91,
+      "max_source_tokens": 48,
+      "max_target_tokens": 50,
+      "test_exact_pairs_seen_in_train": 0,
+      "test_sources_seen_in_train": 323,
+      "note": "Random row split as required. Repeated sources may cross splits; report overlap."
+    },
+    "tokenizer_sha256": "d98595c6aef70d95f72748582fb9b4f53d76dd58c1ae1dd702ad7c84e1caf5e4",
+    "prefix": "<|im_start|>user\nTranslate the following English sentence into Chinese. Output only the translation.\nEnglish: ",
+    "suffix": "\n<|im_end|>\n<|im_start|>assistant\n",
+    "split_hashes": {
+      "train": "141025e9e6e6d406270370e38801be2c1e512ea0ef06fcfbc5c4a582abcaeb07",
+      "test": "8180b17264b8725a80d5b481da76b8a8fc7a8a6be6c1ad60c16b1927b46bab87"
+    }
+  },
+  "counts": {
+    "train": 28825,
+    "test": 3203
+  },
+  "max_sequence_tokens": 144,
+  "truncation": false,
+  "encoded_hashes": {
+    "train": "408b259affd5a3a664e2e1e26924c88606a2d8d4f4b920893cb72b1a4376c592",
+    "test": "36042b18729223645086b40ca7e010239bce449e4a5efbb3b82de384788bcc0f"
+  }
+}

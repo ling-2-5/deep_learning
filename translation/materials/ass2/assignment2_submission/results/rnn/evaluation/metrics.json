@@ -1,0 +1,18 @@
+{
+  "model": "rnn",
+  "test_examples": 3203,
+  "full_test": true,
+  "bleu": 21.655716202685863,
+  "chrf": 19.456604599741986,
+  "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:zh|smooth:exp|version:2.6.0",
+  "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+  "test_nll": 2.8546215637173957,
+  "exact_match_percent": 5.6197315017171405,
+  "decoding": "greedy; no reference tokens used",
+  "max_new_tokens": 51,
+  "outputs_without_eos": 1,
+  "parameters": 3169953,
+  "unseen_source_examples": 2880,
+  "unseen_source_bleu": 20.647286766353698,
+  "unseen_source_chrf": 18.673899553107525
+}
